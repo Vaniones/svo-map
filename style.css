@@ -1,0 +1,42 @@
+html,body {
+    margin: 0px;
+    padding: 0px;
+    background-color: black;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #80808080;
+    border-bottom: 10px;
+}
+.header button {
+    margin-left: 5px;
+    margin-right: 5px;
+    height: 54px;
+
+    font-family: Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow","Segoe UI",sans-serif;
+    font-size: 32px;
+
+    color: #ffffff;
+    background-color: transparent;
+
+    border: solid;
+    border-top: 0px;
+    border-left: 0px;
+    border-right: 0px;
+    border-color: transparent;
+}
+.header button:hover {
+    border-color: #ffffff;
+    border-bottom: -10px;
+
+    background: linear-gradient(transparent,rgba(255,255,255,.12));
+}
+
+body canvas {
+    height: 640px;
+    width: 480px;
+}
